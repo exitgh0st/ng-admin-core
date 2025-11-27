@@ -1,0 +1,24 @@
+# Source files
+src/
+*.ts
+!*.d.ts
+
+# Tests
+*.spec.ts
+*.spec.js
+karma.conf.js
+tsconfig.spec.json
+
+# Development files
+.gitignore
+.editorconfig
+.vscode/
+.idea/
+*.log
+npm-debug.log*
+
+# Documentation (keep README.md)
+docs/
+
+# Build files
+node_modules/

@@ -1,0 +1,55 @@
+{
+  "name": "@labyrinth/ng-admin-core",
+  "version": "1.0.0-beta.1",
+  "description": "Angular Material admin components, services, and utilities for building data-driven applications",
+  "keywords": [
+    "angular",
+    "material",
+    "admin",
+    "dashboard",
+    "components",
+    "ui",
+    "zod",
+    "validation",
+    "crud",
+    "data-table"
+  ],
+  "author": "Labyrinth Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/labyrinth/ng-admin-core.git"
+  },
+  "bugs": {
+    "url": "https://github.com/labyrinth/ng-admin-core/issues"
+  },
+  "homepage": "https://github.com/labyrinth/ng-admin-core#readme",
+  "peerDependencies": {
+    "@angular/animations": "^20.0.0",
+    "@angular/cdk": "^20.0.0",
+    "@angular/common": "^20.0.0",
+    "@angular/core": "^20.0.0",
+    "@angular/forms": "^20.0.0",
+    "@angular/material": "^20.0.0",
+    "@angular/router": "^20.0.0",
+    "rxjs": "^7.8.0",
+    "zod": "^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "sweetalert2": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "ng-packagr": "^20.0.0",
+    "typescript": "~5.8.0"
+  },
+  "scripts": {
+    "build": "ng-packagr -p ng-package.json",
+    "build:watch": "ng-packagr -p ng-package.json --watch"
+  },
+  "sideEffects": false
+}
